@@ -1,0 +1,15 @@
+{
+    "name": "retno/rest-api_php",
+    "description": "crud REST API with php",
+    "type": "composer-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "retno"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
